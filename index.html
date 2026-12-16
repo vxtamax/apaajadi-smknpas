@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMKN Pasirian — Lulus SMK Langsung Siap Kerja & Berkarya</title>
+  <link rel="icon" type="image/png" href="./assets/logo-smknpas.png" />
+  <link rel="apple-touch-icon" href="./assets/logo-smknpas.png" />
+  <meta name="description" content="Microsite & tautan resmi SMKN Pasirian Lumajang: 10 Program Keahlian, Tes Minat Jurusan, Karya Siswa, Mitra Industri, dan Dokumentasi Event Google Drive." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:title" content="SMKN Pasirian — Lulus SMK Langsung Siap Kerja & Berkarya" />
+  <meta property="og:description" content="Cek 10 Jurusan unggulan, ikut Tes Minat Jurusan, dan akses tautan resmi SMKN Pasirian." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/logo-smknpas.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SMKN Pasirian — Official Microsite & Link Hub" />
+  <meta name="twitter:description" content="10 Program Keahlian berbasis praktik industri di SMKN Pasirian, Lumajang." />
+  <meta name="twitter:image" content="./assets/logo-smknpas.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Judul) + Inter (Deskripsi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Mesh -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <header class="top-bar" id="top-bar">
+    <div class="top-bar-inner">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span id="school-badge">Official Microsite & Link Hub</span>
+      </div>
+      <div class="top-actions">
+        <button id="share-btn" class="icon-btn" type="button" aria-label="Bagikan halaman ini" title="Bagikan halaman">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+        </button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ganti tema terang/gelap" title="Ganti tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- Banner Pengumuman / Highlight -->
+    <div id="announcement-banner" class="announcement-banner reveal" hidden></div>
+
+    <!-- 1. HERO SECTION: Tipografi Tegas, Video Looping & 1 CTA Utama -->
+    <section class="hero-card reveal" aria-label="Profil dan Hero SMKN Pasirian">
+      <div class="hero-video-wrap" aria-hidden="true">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+        ></video>
+        <div class="hero-video-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="avatar-ring">
+          <div class="avatar-wrapper" id="avatar-wrapper">
+            <img id="school-logo" src="./assets/logo-smknpas.png" alt="Logo SMKN Pasirian" class="school-logo" />
+            <div class="logo-fallback" id="logo-fallback" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+          </div>
+          <span class="verified-badge" title="Akun Resmi Terverifikasi">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+
+        <p class="hero-school-pill">
+          <span id="school-name">SMKN Pasirian</span> • <span id="school-handle">@smknpasofficial</span>
+        </p>
+
+        <div class="hero-adiwiyata-row">
+          <span class="adiwiyata-badge">
+            <span class="icon-3d-mini icon-3d-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </span>
+            SMK Pusat Keunggulan
+          </span>
+          <span class="adiwiyata-badge adiwiyata-green">
+            <span class="icon-3d-mini icon-3d-emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+            </span>
+            Sekolah Adiwiyata
+          </span>
+        </div>
+
+        <h1 class="hero-headline">
+          <span id="hero-headline-start">Lulus SMK Langsung</span>
+          <span class="kinetic-word" id="kinetic-word">Siap Kerja</span>
+        </h1>
+
+        <p class="hero-subtitle" id="hero-subtitle"></p>
+
+        <a href="#kuis-jurusan" id="hero-cta" class="hero-cta-btn">
+          <span>Cek Jurusan Cocok</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3 TAB UTAMA (Super Ringkas di HP, Tablet & Laptop) -->
+    <nav class="main-tabs reveal" role="tablist" aria-label="Navigasi utama">
+      <button type="button" class="main-tab-btn active" role="tab" aria-selected="true" data-tab="tautan">
+        <span class="icon-3d-mini icon-3d-blue" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+        </span>
+        Tautan & Layanan
+      </button>
+      <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-tab="jurusan">
+        <span class="icon-3d-mini icon-3d-purple" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+        </span>
+        10 Jurusan & Alumni
+      </button>
+      <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-tab="kuis">
+        <span class="icon-3d-mini icon-3d-amber" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"></path></svg>
+        </span>
+        Tes Minat
+      </button>
+    </nav>
+
+    <!-- TAB PANEL 1: TAUTAN & LAYANAN -->
+    <div id="tab-tautan" class="tab-panel active" role="tabpanel">
+      <!-- Tautan Publik -->
+      <section class="section" aria-labelledby="main-links-heading">
+        <div class="section-header">
+          <h2 id="main-links-heading" class="section-title">Tautan Resmi Sekolah</h2>
+        </div>
+        <div id="main-links-container" class="links-stack"></div>
+      </section>
+
+      <!-- Dokumentasi Event Sedang Berlangsung (1 Link Google Drive) -->
+      <section id="gdrive-section" class="section" aria-labelledby="gdrive-heading">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="gdrive-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Google Drive
+            </span>
+            <h2 id="gdrive-heading" class="section-title">Dokumentasi Event Terbaru</h2>
+          </div>
+        </div>
+        <div id="active-event-container"></div>
+      </section>
+
+      <!-- Portal Internal: Khusus Guru & Pengawas -->
+      <section class="section" aria-labelledby="internal-heading">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="internal-pill">Internal Sekolah</span>
+            <h2 id="internal-heading" class="section-title">Portal Guru & Pengawas</h2>
+          </div>
+        </div>
+        <div id="internal-links-container" class="links-stack"></div>
+      </section>
+
+      <!-- Layanan & Kontak Cepat -->
+      <section class="section" aria-labelledby="contact-heading">
+        <div class="section-header">
+          <h2 id="contact-heading" class="section-title">Layanan & Kontak Cepat</h2>
+        </div>
+        <div id="service-card-container"></div>
+      </section>
+    </div>
+
+    <!-- TAB PANEL 2: 10 JURUSAN & ALUMNI -->
+    <div id="tab-jurusan" class="tab-panel" role="tabpanel" hidden>
+      <section class="section" id="jurusan" aria-labelledby="bento-heading">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="gdrive-pill">10 Program Keahlian</span>
+            <h2 id="bento-heading" class="section-title">Jurusan, Prestasi & Karya Siswa</h2>
+          </div>
+        </div>
+
+        <!-- Bento Stats -->
+        <div id="bento-stats-container" class="bento-stats"></div>
+
+        <!-- Filter Rumpun Jurusan (Pill Tabs) -->
+        <div id="major-filters" class="filter-chips" role="tablist" aria-label="Filter rumpun jurusan"></div>
+
+        <!-- Bento 10 Jurusan -->
+        <div id="bento-majors-container" class="bento-majors"></div>
+
+        <!-- Bento Karya Siswa -->
+        <div class="subsection-label">Karya & Praktik Nyata Siswa</div>
+        <div id="bento-works-container" class="bento-works"></div>
+      </section>
+
+      <!-- Mitra Industri (Marquee) & Cerita Alumni -->
+      <section class="section" id="mitra-alumni" aria-labelledby="partners-heading">
+        <div class="section-header">
+          <h2 id="partners-heading" class="section-title">Mitra Industri & Cerita Alumni</h2>
+        </div>
+        <div class="marquee-wrap" aria-label="Daftar mitra industri dan tempat PKL">
+          <div id="partners-marquee" class="marquee-track"></div>
+        </div>
+        <div id="alumni-container" class="alumni-grid"></div>
+      </section>
+    </div>
+
+    <!-- TAB PANEL 3: TES MINAT JURUSAN -->
+    <div id="tab-kuis" class="tab-panel" role="tabpanel" hidden>
+      <section class="section" id="kuis-jurusan" aria-labelledby="quiz-heading">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="gdrive-pill">Interaktif • 30 Detik</span>
+            <h2 id="quiz-heading" class="section-title">Kuis Tes Minat Jurusan</h2>
+          </div>
+        </div>
+        <div id="quiz-container" class="quiz-card"></div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer reveal">
+      <div id="socials-container" class="social-row"></div>
+      <p class="footer-address" id="footer-address"></p>
+      <p class="footer-copy">&copy; <span id="year"></span> SMKN Pasirian. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <!-- Tombol Melayang Tanya Minpas (Buka Asisten Cepat 24/7) -->
+  <button id="floating-wa" type="button" class="floating-wa" aria-label="Buka Asisten Cepat Tanya Minpas">
+    <span class="floating-wa-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+      </svg>
+    </span>
+    <span class="floating-wa-text">Tanya Minpas</span>
+  </button>
+
+  <!-- Pop-up Asisten Cepat Tanya Minpas 24/7 -->
+  <div id="minpas-modal" class="minpas-modal" hidden role="dialog" aria-modal="true" aria-labelledby="minpas-title">
+    <div class="minpas-panel">
+      <div class="minpas-header">
+        <div>
+          <h3 id="minpas-title" class="minpas-title">Tanya Minpas • Asisten Cepat 24/7</h3>
+          <p class="minpas-sub">Pilih topik untuk langsung dapat jawaban instan</p>
+        </div>
+        <button id="minpas-close" type="button" class="minpas-close" aria-label="Tutup">✕</button>
+      </div>
+      <div id="minpas-body" class="minpas-body"></div>
+      <div id="minpas-footer" class="minpas-footer"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span class="toast-icon">✓</span>
+    <span id="toast-message">Tautan disalin!</span>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
